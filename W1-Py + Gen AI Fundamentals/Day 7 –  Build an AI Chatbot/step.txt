@@ -1,0 +1,41 @@
+### Architecture 
+
+User => Enters a question in terminal
+main.py => Accepts input and manages the chat loop
+chat_service.py => Maintains messages and calls the LLM
+Groq / OpenAI API => Processes messages using the selected model
+LLM response => Returned to the chatbot
+Conversation history updated => Previous user and assistant messages are retained
+
+enviroment activite command : .\venv\Scripts\Activate.ps1
+
+Step 1 – Create project structure
+day_07_ai_chatbot/
+│
+├── main.py
+├── chat_service.py
+├── config.py
+├── exceptions.py
+│
+├── .env
+├── .env.example
+├── .gitignore
+└── requirements.txt
+
+Step 2 – Install dependencies
+.\venv\Scripts\python.exe -m pip install -r .\requirements.txt
+
+Step 3 – Configure environment variables
+LLM_PROVIDER=groq
+
+GROQ_API_KEY=your_groq_api_key
+GROQ_MODEL=openai/gpt-oss-20b
+
+OPENAI_API_KEY=your_openai_api_key
+OPENAI_MODEL=your_supported_openai_model
+
+
+Step 4 – Create configuration
+Step 5 – Create custom exceptions
+Step 6 – Create chatbot service
+Step 7 – Create the main application

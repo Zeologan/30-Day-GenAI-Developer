@@ -5,3 +5,5 @@ httpx
 python-dotenv
 tiktoken
 openai
+sentence-transformers
+numpy

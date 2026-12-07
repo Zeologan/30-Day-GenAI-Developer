@@ -7,3 +7,5 @@ tiktoken
 openai
 sentence-transformers
 numpy
+langchain-core
+langchain-groq

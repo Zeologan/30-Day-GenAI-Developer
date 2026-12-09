@@ -1,0 +1,51 @@
+PYTHON NOTES
+============
+
+1. BASICS
+- Python is dynamically typed and indentation-based.
+- Use snake_case for variables and functions, PascalCase for classes.
+- Check the version: python --version
+
+2. DATA STRUCTURES
+- list   : ordered, mutable        -> [1, 2, 3]
+- tuple  : ordered, immutable      -> (1, 2, 3)
+- dict   : key-value pairs         -> {"a": 1}
+- set    : unique, unordered items -> {1, 2, 3}
+
+3. USEFUL PATTERNS
+- List comprehension : [x * 2 for x in nums if x > 0]
+- Dict comprehension : {k: v for k, v in pairs}
+- f-strings          : f"Hello {name}"
+- enumerate / zip    : for i, x in enumerate(items)
+- with open(...)     : always use for file handling
+
+4. ERROR HANDLING
+try:
+    result = risky()
+except ValueError as e:
+    print(e)
+finally:
+    cleanup()
+
+5. VIRTUAL ENVIRONMENTS
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+pip freeze > requirements.txt
+
+6. DJANGO QUICK REMINDERS
+- django-admin startproject mysite
+- python manage.py startapp blog
+- python manage.py makemigrations && python manage.py migrate
+- python manage.py runserver
+
+7. PYTHON FOR AI / LLM WORK
+- Learn: requests, pydantic, asyncio, dotenv.
+- Keep API keys in a .env file; never commit them.
+- Libraries: langchain, chromadb, openai, pypdf, sentence-transformers.
+- Practice: build a small RAG app over these documents.
+
+8. DEBUGGING TIPS
+- Print types and shapes first.
+- Use the logging module instead of print in real projects.
+- Use pdb / breakpoint() to step through code.

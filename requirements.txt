@@ -8,5 +8,8 @@ openai
 sentence-transformers
 numpy
 langchain-core
+langchain-community
 langchain-groq
 langchain-openai
+langchain-text-splitters
+pypdf

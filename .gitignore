@@ -39,3 +39,4 @@ Thumbs.db
 
 # ChromaDB - Local Vector Database
 chroma_db/
+chroma_experiments/

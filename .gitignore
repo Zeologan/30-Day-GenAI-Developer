@@ -36,3 +36,6 @@ build/
 # OS-generated files
 .DS_Store
 Thumbs.db
+
+# ChromaDB - Local Vector Database
+chroma_db/

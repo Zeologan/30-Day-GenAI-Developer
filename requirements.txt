@@ -17,3 +17,5 @@ langchain-chroma
 langchain-huggingface
 pypdf
 python-multipart
+pandas
+chromadb

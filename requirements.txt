@@ -23,3 +23,6 @@ pwdlib[argon2]
 pandas
 chromadb
 email-validator
+
+tenacity
+cachetools

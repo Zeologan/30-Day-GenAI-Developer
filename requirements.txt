@@ -1,5 +1,6 @@
 pydantic
 fastapi
+sqlalchemy
 uvicorn[standard]
 httpx
 python-dotenv
@@ -17,5 +18,8 @@ langchain-chroma
 langchain-huggingface
 pypdf
 python-multipart
+PyJWT
+pwdlib[argon2]
 pandas
 chromadb
+email-validator

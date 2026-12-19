@@ -48,3 +48,9 @@ storage/chat_history.db
 evaluation_results/
 
 .ipynb_checkpoints/
+secure_rag.db
+chroma_db/
+storage/
+evaluation_results/
+
+*.pyc

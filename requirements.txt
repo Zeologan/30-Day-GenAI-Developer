@@ -1,3 +1,4 @@
+# For Rag Application
 pydantic
 fastapi
 sqlalchemy

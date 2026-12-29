@@ -53,5 +53,5 @@ secure_rag.db
 chroma_db/
 storage/
 evaluation_results/
-
+reports/
 *.pyc
